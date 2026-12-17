@@ -19,3 +19,7 @@ Rodando o Medusa no IP da VM e usando as wordlists de usuários e senhas para um
 <img src="https://github.com/dedaloaraujo/Brute_force-FTP-Web-SMB/blob/main/images/Screenshot_2026-12-17_20-21-05.png">
 <br>
 <br>
+Rodando o Medusa para simular um ataque de força bruta em um formulário de login web:
+<img src="https://github.com/dedaloaraujo/Brute_force-FTP-Web-SMB/blob/main/images/Screenshot_2026-12-17_20-40-37.png">
+<br>
+<br>
