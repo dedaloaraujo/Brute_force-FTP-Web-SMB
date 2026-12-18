@@ -23,3 +23,7 @@ Rodando o Medusa para simular um ataque de força bruta em um formulário de log
 <img src="https://github.com/dedaloaraujo/Brute_force-FTP-Web-SMB/blob/main/images/Screenshot_2026-12-17_20-40-37.png">
 <br>
 <br>
+Rodando o enum4linux para listar os usuários da VM:
+<img src="https://github.com/dedaloaraujo/Brute_force-FTP-Web-SMB/blob/main/images/Screenshot_2026-12-17_20-51-31.png">
+<br>
+<br>
