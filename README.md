@@ -27,3 +27,7 @@ Rodando o enum4linux para listar os usuários da VM:
 <img src="https://github.com/dedaloaraujo/Brute_force-FTP-Web-SMB/blob/main/images/Screenshot_2026-12-17_20-51-31.png">
 <br>
 <br>
+Criando wordlists com os usuários reais achados através do enum4linux e senhas comuns:
+<img src="https://github.com/dedaloaraujo/Brute_force-FTP-Web-SMB/blob/main/images/Screenshot_2026-12-17_21-04-44.png">
+<br>
+<br>
