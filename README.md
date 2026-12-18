@@ -31,3 +31,7 @@ Criando wordlists com os usuários reais achados através do enum4linux e senhas
 <img src="https://github.com/dedaloaraujo/Brute_force-FTP-Web-SMB/blob/main/images/Screenshot_2026-12-17_21-18-34.png">
 <br>
 <br>
+Rodando o Medusa no IP da VM e usando as wordlists de usuários e senhas para um ataque de força bruta no serviço de SMB:
+<img src="https://github.com/dedaloaraujo/Brute_force-FTP-Web-SMB/blob/main/images/Screenshot_2026-12-17_21-26-15.png">
+<br>
+<br>
